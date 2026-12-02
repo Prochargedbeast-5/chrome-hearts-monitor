@@ -13,6 +13,7 @@
   ],
   "delivered": [
     "New shopping category:https://www.chromehearts.com/eyewear",
+    "New shopping category:https://www.chromehearts.com/hat",
     "New shopping category:https://www.chromehearts.com/hoodie",
     "New shopping category:https://www.chromehearts.com/scarf",
     "New shopping category:https://www.chromehearts.com/slippers",
@@ -21,9 +22,7 @@
     "Restock:https://www.chromehearts.com/baccarat/wine/177733CRYXXX042.html:2026-11-26T15:46:54.598440+00:00",
     "Restock:https://www.chromehearts.com/scents/33-eau-de-parfum/162006CRYXXX272.html:2026-11-26T15:45:55.142265+00:00"
   ],
-  "pending": {
-    "New shopping category:https://www.chromehearts.com/hat": "New shopping category: hat\nhttps://www.chromehearts.com/hat\nListing detected; stock and checkout availability are not verified."
-  },
+  "pending": {},
   "products": {
     "https://www.chromehearts.com/baccarat/ashtray/177730CRYXXX013.html": "ASHTRAY",
     "https://www.chromehearts.com/baccarat/champagne-flute/177731CRYXXX042.html": "CHAMPAGNE FLUTE",
