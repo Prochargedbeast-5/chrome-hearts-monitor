@@ -17,6 +17,7 @@
     "New shopping category:https://www.chromehearts.com/hat",
     "New shopping category:https://www.chromehearts.com/hoodie",
     "New shopping category:https://www.chromehearts.com/scarf",
+    "New shopping category:https://www.chromehearts.com/silichrome",
     "New shopping category:https://www.chromehearts.com/slippers",
     "Restock:https://www.chromehearts.com/baccarat/tumbler/174132CRYXXX015.html:2026-11-19T18:40:59.518578+00:00",
     "Restock:https://www.chromehearts.com/baccarat/tumbler/174132CRYXXX015.html:2026-11-26T15:48:54.943332+00:00",
@@ -24,9 +25,7 @@
     "Restock:https://www.chromehearts.com/scents/33-eau-de-parfum/162006CRYXXX272.html:2026-11-26T15:45:55.142265+00:00",
     "Restock:https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html:2026-12-04T16:57:57.295118+00:00"
   ],
-  "pending": {
-    "New shopping category:https://www.chromehearts.com/silichrome": "New shopping category: silichrome\nhttps://www.chromehearts.com/silichrome\nListing detected; stock and checkout availability are not verified."
-  },
+  "pending": {},
   "products": {
     "https://www.chromehearts.com/baccarat/ashtray/177730CRYXXX013.html": "ASHTRAY",
     "https://www.chromehearts.com/baccarat/champagne-flute/177731CRYXXX042.html": "CHAMPAGNE FLUTE",
